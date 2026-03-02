@@ -3,8 +3,8 @@
 #include <ESP8266WiFi.h>
 #include <ArduinoJson.h>
 
-const char* ssid = "Epiphany"; //Enter SSID
-const char* password = "Jeanneau452"; //Enter Password
+const char* ssid = ""; //Enter SSID
+const char* password = ""; //Enter Password
 const char* websockets_server_host = "192.168.8.197"; //Enter server adress
 const char* websockets_uri = "/signalk/v1/stream?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkZXZpY2UiOiJFcGlwaGFueS1BY2Nlc3MiLCJpYXQiOjE3NzE3OTkxODEsImV4cCI6MTgwMzM1Njc4MX0.0lziZtB0hHDbDuZLCByQzx-SBynZthQJnu7mpJAYuns&subscribe=all";
 const uint16_t websockets_server_port = 3000; // Enter server port
